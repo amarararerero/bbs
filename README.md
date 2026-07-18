@@ -6,7 +6,7 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![PayPal Integration](https://img.shields.io/badge/PayPal-Sandbox_API-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://developer.paypal.com/)
 
-Self-ordering and management system built for **Boss Burger Solo**. It handles customer ordering, kitchen status tracking, cashier POS checkouts, and sales reports.
+Self-ordering and management system built for **Boss Burger Solo**. It handles customer ordering, kitchen status tracking, cashier POS checkouts, and sales reports. 
 
 ---
 
@@ -264,7 +264,7 @@ gantt
         <a href="https://github.com/notyourstepdad">
           <img src="https://github.com/notyourstepdad.png" width="80px;" alt="notyourstepdad" style="border-radius: 50%;" />
           <br />
-          <sub><b>notyourstepdad</b></sub>
+          <sub><b>notyourstepdad.</b></sub>
         </a>
       </td>
       <td align="center">
